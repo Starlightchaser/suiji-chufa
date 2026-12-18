@@ -1,0 +1,39 @@
+{
+  "destination": "鞍山市",
+  "region": "东北 · 辽宁",
+  "headline": "看过旧厂房里的高炉，再去千山认认古庙与奇松。",
+  "experiences": [
+    {
+      "title": "走进老厂房看一座高炉",
+      "body": "鞍钢集团展览馆设在老烧结厂房里，一号高炉的特展讲的是鞍山的钢铁往事。",
+      "tip": "出发前先看展览馆的开放和预约安排。",
+      "sources": [1]
+    },
+    {
+      "title": "到千山的岩峰和古庙间走一段",
+      "body": "沿山路看奇松和峭石，在古庙前歇一歇。",
+      "tip": "按体力选路线，登山前看看天气。",
+      "sources": [2, 3]
+    }
+  ],
+  "extras": [
+    {
+      "title": "遇上产季，尝尝南果梨",
+      "body": "逛市场时问一声有没有本地南果梨，碰上鲜果就带几个。",
+      "sources": [3]
+    }
+  ],
+  "sources": [
+    {"title": "辽宁省文化和旅游厅 · 鞍钢集团展览馆", "url": "https://whly.ln.gov.cn/whly/wlzt/sjly/ajjq/2026010815314636506/index.shtml"},
+    {"title": "辽宁省文化和旅游厅 · 辽宁千山景区", "url": "https://whly.ln.gov.cn/whly/wlzt/sjly/ajjq/2026012815300948615/index.shtml"},
+    {"title": "辽宁省人民政府 · 鞍山文体旅报道", "url": "https://www.ln.gov.cn/web/ywdt/tpxx/2024052909384872342/index.shtml"}
+  ],
+  "photo": {
+    "file": "qianshan.jpg",
+    "caption": "鞍山 · 千山",
+    "author": "红烧腰果",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8D%83%E5%B1%B1.jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+}

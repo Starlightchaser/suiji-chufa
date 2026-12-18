@@ -12,6 +12,8 @@
   <a href="https://starlightchaser.github.io/suiji-chufa/">在线抽一站 ↗</a> · <a href="#预览">先看界面</a> · <a href="#核心功能">怎么玩</a> · <a href="#接下来怎么玩">接下来的版本</a>
 </p>
 
+**2026年12月18日更新：开源随即出发[旅行灵感卡 Skill](#灵感卡-skill)。**
+
 ## 一句话需求
 
 难得放假，还没想好去哪儿？给想出门的人一局“赛博飞镖扎地图”：抽一个目的地，看看有没有让你愿意出发的理由。
@@ -231,3 +233,34 @@ python -m http.server 8000 --directory site
 当前未附加开源许可证；第三方照片与数据的许可见各自来源说明。
 
 喜欢哪一张、哪一站让你想立刻查攻略，欢迎到仓库 Issues 留下来。也许下一张灵感卡，就会因为这条反馈更有意思。
+
+## 灵感卡 Skill
+
+把一个目的地写成一张有出处的旅行灵感卡。你可以指定地点、从某个地区抽一站，或让 AI 按兴趣挑体验。默认输出 PNG 和带出处链接的 HTML，也可以只要中文纯文本。
+
+### 怎么安装
+
+下载仓库，把整个 [`suiji-inspiration-card` 文件夹](skills/suiji-inspiration-card/)复制到支持 Agent Skills 的 AI 助手的技能目录，或用助手的导入功能选中这一文件夹。如果助手只能读取附件，就压缩整个目录发给它，提示「请读取里面的 `SKILL.md` 和所需的配套文件，用它帮我做旅行灵感卡」。
+
+需要一起复制的是 `SKILL.md`、`references/`、`assets/`、`scripts/`、`LICENSE` 和 `NOTICE.md`。抽签和 HTML 渲染脚本用 Python 3.9+ 即可运行。资料查证需要助手能上网或由你提供来源，PNG 需要浏览器截图或相应的导出工具。
+
+### 可以怎么问
+
+| 示例提示 | 会得到什么 |
+| --- | --- |
+| 给我做一张鞍山的旅行灵感卡 | 一张图文卡，例如去看老厂房里的高炉，再去千山走走，附出发前要核对的事项和出处。 |
+| 从东北随机抽一站，只给我文字 | 从国内地区库中抽出一个目的地，直接给可复制的中文卡片。 |
+| 从西欧随机一站。我喜欢老街和市集，尽量少走路 | 在本次核对的区域候选中抽一站，优先写符合偏好的体验。 |
+| 用灵感卡 Skill 记住，我以后想优先看老工厂改造的展馆 | 先给一条可保存的兴趣摘要，确认后追加到项目的兴趣记忆。 |
+
+想先看实际输出，在仓库根目录运行下面这条命令，然后打开生成的 `anshan.html`。
+
+```sh
+python skills/suiji-inspiration-card/scripts/render_card.py skills/suiji-inspiration-card/assets/example-anshan.json anshan.html
+```
+
+### 文件与许可
+
+- [SKILL.md](skills/suiji-inspiration-card/SKILL.md) 是入口。[references/](skills/suiji-inspiration-card/references/) 提供抽签口径、区划、问卷、短样卡和图文操作。
+- [assets/](skills/suiji-inspiration-card/assets/) 放图文模板和示例，[scripts/](skills/suiji-inspiration-card/scripts/) 负责抽签和 HTML 渲染。自用时成品与兴趣记忆写在你指定的目录或项目的本地数据目录。
+- Skill 的原创说明、脚本与模板采用 [MIT](skills/suiji-inspiration-card/LICENSE)。照片、区划资料和各自的许可及署名见 [NOTICE.md](skills/suiji-inspiration-card/NOTICE.md)。网页体验版的来源说明仍见上文。
