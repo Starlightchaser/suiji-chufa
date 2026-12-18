@@ -252,22 +252,16 @@ AI 需能读取 GitHub 仓库及配套文件；图文卡的导出形式取决于
 
 **随即出发 · 旅行灵感卡**
 
-还没想好去哪儿？抽一个地方，看看为什么值得去、到了能怎么玩，并附上参考资料。
+还没想好去哪儿？让随机告诉你答案？AI 帮你抽一个地方，看看为什么值得去、到了能怎么玩，并附上参考资料。
 
-- **随机目的地**：「全国随机一站」「从湖南随机一站」「从西欧随机一站」。
-- **指定目的地**：「给我做一张鞍山的旅行灵感卡」。
-- **按兴趣定制**：默认按原版风格寻找地方特色。你也可以说「我喜欢古建和市集，帮我抽一站」，或回答两道多选题。
-- **选择交付形式**：默认制作图文卡，也可以说「只要文字」。
-- **记住旅行偏好**：「记住我喜欢逛老工厂改造的展馆」或输入 `/learn`，确认后留给下次使用。
-
-想先看实际输出，在仓库根目录运行下面这条命令，然后打开生成的 `anshan.html`。
-
-```sh
-python skills/suiji-inspiration-card/scripts/render_card.py skills/suiji-inspiration-card/assets/example-anshan.json anshan.html
-```
+- **随机目的地**：「**全国**随机一站」「从**浙江**随机一站」「从**华中**随机一站」，也可以试试「从**西欧**随机一站」，但境内目的地将体验更好。
+- **指定目的地**：「给我做一张**鞍山**的旅行灵感卡」。
+- **按兴趣定制**：默认按原版风格寻找地方特色。你也可以说「**我喜欢古建和市集，**帮我抽一站」，或**召唤问卷**来更了解自己的兴趣。
+- **选择交付形式**：默认制作图文卡，也可以说「**只要文字**」。
+- **记住旅行偏好**：在使用skill过程中，AI会根据「记住我喜欢逛老工厂改造的展馆」**自动学习你的兴趣**；你也可以主动输入 `/learn`，确认后留给下次使用。可以在项目根目录的 `.local/suiji-inspiration-card/interest-memory.md`（默认路径）找到你的兴趣记忆，或者让AI帮你管理。
 
 ### 文件与许可
 
-- [SKILL.md](skills/suiji-inspiration-card/SKILL.md) 是入口。[references/](skills/suiji-inspiration-card/references/) 提供抽签口径、区划、问卷、短样卡和图文操作。
+- [SKILL.md](skills/suiji-inspiration-card/SKILL.md) 是入口。[references/](skills/suiji-inspiration-card/references/) 提供抽签口径、区划、问卷、短样卡、图文操作和产品介绍。
 - [assets/](skills/suiji-inspiration-card/assets/) 放图文模板和示例，[scripts/](skills/suiji-inspiration-card/scripts/) 负责抽签和 HTML 渲染。自用时成品与兴趣记忆写在你指定的目录或项目的本地数据目录。
 - Skill 的原创说明、脚本与模板采用 [MIT](skills/suiji-inspiration-card/LICENSE)。照片、区划资料和各自的许可及署名见 [NOTICE.md](skills/suiji-inspiration-card/NOTICE.md)。网页体验版的来源说明仍见上文。
